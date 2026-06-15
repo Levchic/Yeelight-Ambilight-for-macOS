@@ -1,0 +1,4 @@
+yeelight
+pillow
+numpy
+pyobjc-framework-Quartz
